@@ -36,7 +36,7 @@ A partir da **v69**, o próprio HK Manager verifica atualização no canal ofici
 
 - botão **Verificar atualização** no Início e em **Configurações → Atualização do HK Manager**;
 - selo **ATUALIZAÇÃO DISPONÍVEL** ou **VOCÊ ESTÁ NA MAIS RECENTE**;
-- aviso ao abrir quando tiver atualização, com opção para desligar;
+- aviso direto em toda abertura quando tiver atualização, com opção para desligar;
 - download somente do APK oficial da release;
 - conferência de pacote, versão maior e assinatura igual antes de instalar;
 - nunca instala sozinho e nunca faz downgrade.
@@ -253,9 +253,13 @@ Nenhum APK é impossível de analisar, mas a proteção dificulta adulteração 
 
 # 🧾 Histórico das versões
 
+## v70 — Atualização direta ao abrir
+
+Verificação automática em toda abertura, sem limite de um dia, com trava apenas contra repetição na mesma sessão e opção para desligar.
+
 ## v69 — Atualização oficial e descrição completa
 
-Botão de atualização no Início e nas Configurações, aviso diário configurável, download do APK oficial com conferência de assinatura e descrição completa do aplicativo e das versões.
+Botão de atualização no Início e nas Configurações, aviso ao abrir configurável, download do APK oficial com conferência de assinatura e descrição completa do aplicativo e das versões.
 
 ## v68 — Galeria premium
 
@@ -546,10 +550,35 @@ A v69 traz o botão de atualização que faltava e a descrição completa do HK 
 - Download somente do APK oficial anexado à release.
 - Conferência de pacote, versão maior e assinatura igual antes de instalar.
 - Nunca instala sozinho e nunca faz downgrade.
-- Descrição completa agrupada por função, com histórico resumido da v1 à v69.
+- Descrição completa agrupada por função, com histórico resumido da v1 à v70.
 
 ### Como atualizar
 
 Quem já usa a v68 pode baixar o `hk-manager-v69.apk` desta release e instalar por cima. A partir desta versão, as próximas podem ser verificadas dentro do próprio HK Manager.
 
 **Feito por Lord Hk.** 🦇
+
+---
+
+# 🚀 Notas da release v70
+
+## HK Manager v70 — Atualização direta ao abrir
+
+A v70 remove o limite de uma verificação automática por dia.
+
+### Novidades
+
+- Com **Avisar atualização ao abrir** ligado, o HK Manager consulta o canal oficial **em toda abertura**.
+- Se houver versão maior, o aviso aparece direto, sem esperar um dia.
+- Na mesma sessão, ele não repete a verificação automática nem empilha o mesmo diálogo.
+- A opção pode ser desligada em **Configurações → Avisar atualização ao abrir**.
+- **Verificar atualização** manual continua disponível a qualquer momento.
+- Download somente do APK oficial, com conferência de pacote, versão maior e assinatura igual antes de instalar.
+- Nunca instala sozinho e nunca faz downgrade.
+
+### Como atualizar
+
+Quem já usa a v69 pode baixar o `hk-manager-v70.apk` desta release e instalar por cima. A partir desta versão, as próximas são verificadas direto em toda abertura, se a opção estiver ligada.
+
+**Feito por Lord Hk.** 🦇
+
