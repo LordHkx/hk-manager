@@ -261,6 +261,10 @@ Nenhum APK é impossível de analisar, mas a proteção dificulta adulteração 
 
 # 🧾 Histórico das versões
 
+## v73 — Aviso de atualização rápido
+
+Verificação automática imediata ao abrir, sem a espera artificial de 3 segundos, em segundo plano e sem travar a tela; timeout curto de rede, diálogo assim que a resposta chega e aviso guardado se o app sair da frente antes da resposta.
+
 ## v72 — Aplicativos em segundo plano
 
 Tela aprovada com resumo, selo Shizuku/root, busca, abas e cartões de processos/serviços reais, memória, tempo, Detalhes e Parar conferido; sem acesso privilegiado, uso recente honesto com Acesso ao uso.
@@ -562,7 +566,7 @@ A v69 traz o botão de atualização que faltava e a descrição completa do HK 
 - **Verificar atualização** no Início e em Configurações.
 - Consulta ao canal oficial **LordHkx/hk-manager** no GitHub.
 - Selo **ATUALIZAÇÃO DISPONÍVEL** ou **VOCÊ ESTÁ NA MAIS RECENTE**.
-- Aviso ao abrir quando tiver atualização, com opção para desligar.
+- Aviso imediato ao abrir quando tiver atualização, sem espera artificial, com opção para desligar.
 - Download somente do APK oficial anexado à release.
 - Conferência de pacote, versão maior e assinatura igual antes de instalar.
 - Nunca instala sozinho e nunca faz downgrade.
@@ -652,5 +656,36 @@ Baixe o arquivo **hk-manager-v72.apk** nos Assets abaixo. Não baixe o **Source 
 ### Como atualizar
 
 Quem já usa a v71 pode baixar o `hk-manager-v72.apk` desta release e instalar por cima, sem desinstalar.
+
+**Feito por Lord Hk.** 🦇
+
+
+---
+
+# 🚀 Notas da release v73
+
+## HK Manager v73 — Aviso de atualização rápido
+
+A v73 deixa o aviso automático de atualização rápido de verdade.
+
+### Novidades
+
+- Removida a espera artificial de **3 segundos** antes de verificar.
+- A consulta ao canal oficial começa **imediatamente ao abrir**, em segundo plano e sem travar a tela.
+- Timeout curto na verificação automática: **4 segundos** para conectar e **6 segundos** para ler. Na manual, **8/12 segundos**.
+- O diálogo **ATUALIZAÇÃO DISPONÍVEL** aparece assim que a resposta chega.
+- Se o aplicativo sair da frente ou estiver em janela flutuante antes da resposta, o aviso fica guardado e aparece ao voltar, sem repetir a consulta na mesma sessão.
+- Falha automática continua silenciosa; erro só aparece em **Verificar atualização**.
+- Descrição completa agrupada por função, com histórico resumido da v1 à v73.
+
+> ⚠️ **Aviso do Android ao instalar:** como o HK Manager é baixado fora da Play Store e usa permissões poderosas, o Play Protect pode mostrar “pode ser nocivo/perigoso”. É o aviso padrão para aplicativo fora da loja. Baixando do canal oficial **LordHkx/hk-manager**, toque em **Mais detalhes → Instalar mesmo assim**.
+
+### Baixar
+
+Baixe o arquivo **hk-manager-v73.apk** nos Assets abaixo. Não baixe o **Source code** achando que é o aplicativo.
+
+### Como atualizar
+
+Quem já usa a v72 pode baixar o `hk-manager-v73.apk` desta release e instalar por cima, sem desinstalar.
 
 **Feito por Lord Hk.** 🦇
