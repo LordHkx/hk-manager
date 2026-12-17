@@ -10,6 +10,7 @@ Ele junta, em um só app:
 - visualização e edição de APK, ZIP e outros compactados;
 - ferramentas de dex/smali, XML binário e `resources.arsc`;
 - gerenciamento avançado de aplicativos;
+- aplicativos em segundo plano com processos, serviços, memória e tempo reais;
 - player de áudio e vídeo com PiP, notificação e widget;
 - galeria premium;
 - terminal, root e Shizuku;
@@ -111,6 +112,9 @@ O HK Manager não promete derrotar proteção de aplicativo de terceiro, descrip
 - **AppOps:** bloquear operação sem revogar a permissão. O aplicativo acha que ainda tem acesso, mas recebe vazio ou negado. Útil para Bluetooth, Wi-Fi próximo, localização, sensores e outras operações.
 - **Bloquear componentes:** ativar ou bloquear telas, serviços, receivers e providers.
 - Backup de aplicativo e restauração quando o acesso privilegiado permite.
+- **Aplicativos em segundo plano:** resumo rodando agora/memória/sistema/usuário, selo Shizuku/root, busca, abas Usuário/Sistema/Todos e cartões com ícone real, selos **RODANDO/SERVIÇO**, memória, tempo, Detalhes e Parar.
+- Parar pede confirmação, avisa aplicativo do sistema/crítico e confere a nova lista antes de dizer que parou; se o Android recriar o processo, isso é dito na cara.
+- Sem Shizuku/root, mostra **uso recente** das últimas 24 horas com Acesso ao uso e botão Ajustes, sem fingir lista de processos rodando.
 - Linguagem simples na tela: resultado primeiro, detalhe técnico só se a pessoa quiser ver.
 
 Algumas ações dependem de Shizuku ou root porque o Android não entrega esse poder a um aplicativo comum.
@@ -249,12 +253,17 @@ Nenhum APK é impossível de analisar, mas a proteção dificulta adulteração 
 
 - Android 7.0 ou mais recente.
 - Algumas funções funcionam sem root e sem Shizuku.
-- Congelar, AppOps, componentes, internet por app, Wi-Fi e pastas restritas podem exigir Shizuku ou root.
+- Congelar, AppOps, componentes, internet por app, Wi-Fi, pastas restritas e a lista real de segundo plano podem exigir Shizuku ou root.
+- Sem Shizuku/root, segundo plano usa a permissão especial **Acesso ao uso** para mostrar uso recente.
 - Instalar APK pode exigir permitir **Instalar apps desconhecidos** para o HK Manager.
 
 ---
 
 # 🧾 Histórico das versões
+
+## v72 — Aplicativos em segundo plano
+
+Tela aprovada com resumo, selo Shizuku/root, busca, abas e cartões de processos/serviços reais, memória, tempo, Detalhes e Parar conferido; sem acesso privilegiado, uso recente honesto com Acesso ao uso.
 
 ## v71 — Verificação de atualização corrigida
 
@@ -611,5 +620,37 @@ A v71 corrige a verificação de atualização pelo canal oficial.
 ### Como atualizar
 
 Quem já usa a v70 pode baixar o `hk-manager-v71.apk` desta release e instalar por cima.
+
+**Feito por Lord Hk.** 🦇
+
+---
+
+# 🚀 Notas da release v72
+
+## HK Manager v72 — Aplicativos em segundo plano
+
+A v72 traz a tela de aplicativos em segundo plano no layout aprovado.
+
+### Novidades
+
+- Acesso em **Ferramentas → Segundo plano**, na gaveta e no cartão dentro do Gerenciador de apps.
+- Resumo **Rodando agora / Memória / Sistema / Usuário** com números reais.
+- Selo **Shizuku/root conectado**, busca por nome ou pacote e abas **Usuário / Sistema / Todos**.
+- Cartões com ícone real, nome, pacote, selos **RODANDO/SERVIÇO**, memória, tempo de processo, **Detalhes** e **Parar**.
+- Com Shizuku/root, processos e serviços reais do Android; memória PSS quando o Android entrega, RSS como reserva.
+- Parar pede confirmação, avisa aplicativo do sistema/crítico e só confirma depois de reler a lista. Se o processo voltar, a tela avisa.
+- Sem Shizuku/root, mostra **uso recente** das últimas 24 horas com a permissão **Acesso ao uso**, selo **USO RECENTE** e botão **Ajustes**, sem fingir quem está rodando.
+- Voltar, Detalhes e pós-ação preservam origem, rolagem, busca e aba.
+- Descrição completa agrupada por função, com histórico resumido da v1 à v72.
+
+> ⚠️ **Aviso do Android ao instalar:** como o HK Manager é baixado fora da Play Store e usa permissões poderosas, o Play Protect pode mostrar “pode ser nocivo/perigoso”. É o aviso padrão para aplicativo fora da loja. Baixando do canal oficial **LordHkx/hk-manager**, toque em **Mais detalhes → Instalar mesmo assim**.
+
+### Baixar
+
+Baixe o arquivo **hk-manager-v72.apk** nos Assets abaixo. Não baixe o **Source code** achando que é o aplicativo.
+
+### Como atualizar
+
+Quem já usa a v71 pode baixar o `hk-manager-v72.apk` desta release e instalar por cima, sem desinstalar.
 
 **Feito por Lord Hk.** 🦇
