@@ -30,6 +30,9 @@ Ele junta, em um só app:
 1. Abra a release mais recente no GitHub.
 2. Baixe o arquivo `hk-manager-vNN.apk` em **Assets**.
 3. Instale normalmente. Se o Android pedir, permita instalar aplicativos desconhecidos para o navegador ou gerenciador usado no download.
+
+> ⚠️ **Aviso do Android ao instalar:** como o HK Manager é baixado fora da Play Store e usa permissões poderosas, o Play Protect pode mostrar “pode ser nocivo/perigoso”. É o aviso padrão para aplicativo fora da loja. Baixando do canal oficial **LordHkx/hk-manager**, toque em **Mais detalhes → Instalar mesmo assim**.
+
 4. Nas versões seguintes, instale por cima: a assinatura é a mesma, então não precisa desinstalar nem perder as configurações.
 
 A partir da **v69**, o próprio HK Manager verifica atualização no canal oficial:
