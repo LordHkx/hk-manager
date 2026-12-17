@@ -36,7 +36,7 @@ A partir da **v69**, o próprio HK Manager verifica atualização no canal ofici
 
 - botão **Verificar atualização** no Início e em **Configurações → Atualização do HK Manager**;
 - selo **ATUALIZAÇÃO DISPONÍVEL** ou **VOCÊ ESTÁ NA MAIS RECENTE**;
-- aviso ao abrir no máximo **1 vez por dia**, com opção para desligar;
+- aviso ao abrir quando tiver atualização, com opção para desligar;
 - download somente do APK oficial da release;
 - conferência de pacote, versão maior e assinatura igual antes de instalar;
 - nunca instala sozinho e nunca faz downgrade.
@@ -542,7 +542,7 @@ A v69 traz o botão de atualização que faltava e a descrição completa do HK 
 - **Verificar atualização** no Início e em Configurações.
 - Consulta ao canal oficial **LordHkx/hk-manager** no GitHub.
 - Selo **ATUALIZAÇÃO DISPONÍVEL** ou **VOCÊ ESTÁ NA MAIS RECENTE**.
-- Aviso ao abrir no máximo 1 vez por dia, com opção para desligar.
+- Aviso ao abrir quando tiver atualização, com opção para desligar.
 - Download somente do APK oficial anexado à release.
 - Conferência de pacote, versão maior e assinatura igual antes de instalar.
 - Nunca instala sozinho e nunca faz downgrade.
