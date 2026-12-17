@@ -253,6 +253,10 @@ Nenhum APK é impossível de analisar, mas a proteção dificulta adulteração 
 
 # 🧾 Histórico das versões
 
+## v71 — Verificação de atualização corrigida
+
+Leitura da resposta real do GitHub corrigida (asset com objeto aninhado), digest SHA-256 conferido no download e falha automática ao abrir silenciosa; erro só na verificação manual.
+
 ## v70 — Atualização direta ao abrir
 
 Verificação automática em toda abertura, sem limite de um dia, com trava apenas contra repetição na mesma sessão e opção para desligar.
@@ -550,7 +554,7 @@ A v69 traz o botão de atualização que faltava e a descrição completa do HK 
 - Download somente do APK oficial anexado à release.
 - Conferência de pacote, versão maior e assinatura igual antes de instalar.
 - Nunca instala sozinho e nunca faz downgrade.
-- Descrição completa agrupada por função, com histórico resumido da v1 à v70.
+- Descrição completa agrupada por função, com histórico resumido da v1 à v71.
 
 ### Como atualizar
 
@@ -582,3 +586,27 @@ Quem já usa a v69 pode baixar o `hk-manager-v70.apk` desta release e instalar p
 
 **Feito por Lord Hk.** 🦇
 
+
+
+---
+
+# 🚀 Notas da release v71
+
+## HK Manager v71 — Verificação de atualização corrigida
+
+A v71 corrige a verificação de atualização pelo canal oficial.
+
+### Novidades
+
+- O APK oficial publicado no GitHub agora é reconhecido de verdade: a resposta real da API traz objeto aninhado no asset e o leitor antigo falhava.
+- Nome, tamanho e digest SHA-256 do asset são conferidos no download, além de pacote, versão maior e assinatura igual.
+- Se a verificação automática ao abrir falhar, ela fica silenciosa, sem diálogo de erro.
+- Erro só aparece na verificação manual, em **Verificar atualização**.
+- Igual ou menor: **VOCÊ ESTÁ NA MAIS RECENTE**. Maior: **ATUALIZAÇÃO DISPONÍVEL**. Nunca instala sozinho nem versão menor.
+- Descrição completa agrupada por função, com histórico resumido da v1 à v71.
+
+### Como atualizar
+
+Quem já usa a v70 pode baixar o `hk-manager-v71.apk` desta release e instalar por cima.
+
+**Feito por Lord Hk.** 🦇
