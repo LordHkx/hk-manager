@@ -26,6 +26,68 @@ Ele junta, em um só app:
 
 ---
 
+## 🆕 Novidade da v77 — congelamento automático
+
+Ao desligar a tela, o HK Manager congela os apps da lista
+própria via Shizuku/root, com atraso escolhido na cara
+(Imediato, 30 segundos, 1 minuto ou 5 minutos), cancelamento
+ao desbloquear antes, exceção enquanto carrega e registro da
+última rodada. A migração do IceBox usa os apps congelados
+agora como lista, com escolha de substituir ou somar.
+Protegidos (HK, Shizuku, lançador, teclado, telefone/SMS
+padrão, SystemUI, Configurações e instalador) nunca
+congelam automaticamente. Descongelar na mão um app da lista
+pergunta se ele sai da lista ou fica para congelar de novo.
+O serviço mostra notificação permanente discreta porque o
+Android exige e tenta religar após reiniciar se a função
+estava ligada, dentro dos limites do Android/HyperOS
+declarados na tela.
+
+## Novidade da v76 — descongelar completo
+
+Descongelar confere o pacote, a tela inicial do app e a
+suspensão do sistema, liberando a tela principal bloqueada
+por ajuste e tentando dessuspender, sempre relendo o estado
+real antes de afirmar sucesso. Se o ícone continuar
+bloqueado ou o app seguir suspenso, a mensagem diz isso na
+cara. Detalhes do app ganhou o Diagnóstico do ícone com os
+selos Estado do app, Ícone na tela inicial e Suspenso pelo
+sistema, relidos na hora. A lista de apps também é relida ao
+voltar ao Gerenciador ou retomar o HK com ele aberto, sem
+estado velho de cache.
+
+## 🆕 Novidade da v75 — desafio visual (todas as telas)
+
+A reconstrução visual seguindo as imagens de layout
+aprovadas chegou a todas as telas que faltavam depois do
+lote piloto: Analisador, Ajuda, Terminal, cadastro de
+servidor, Edição rápida, editores, Logcat, Duplicados,
+SQLite, dex/smali, servidores, Comparar, XML/recursos,
+Keystores, Plugins, ferramentas de texto, Backup, gerência
+remota, documentos, permissões, QR/cor, cortar áudio,
+informações técnicas/de vídeo/do áudio, usos do dex,
+reparar dex/PDF, diagnóstico, TAR/7z, fonte smali,
+Gerenciador de apps, diálogos, Propriedades, Player,
+Galeria e Aplicativos em segundo plano — além de
+Detalhes/Gerenciar, AppOps, componentes, Wi-Fi, bloqueador
+de anúncios, editor de save, Instalar APK, Abrir com HK
+Manager, menus e estados vazios/de erro no mesmo sistema:
+cartão próprio em gradiente com borda dourada, morcego
+dourado real, fonte serifada embutida e filetes
+ornamentais. Widget intocado e nenhuma função mudou de
+lugar.
+
+## Novidade da v74 — desafio visual (lote piloto)
+
+Reconstrução visual seguindo as imagens de layout aprovadas,
+começando por Início, Arquivos e resultados, Ferramentas e
+gaveta, Dentro do APK/ZIP, Informações do APK e
+Configurações: fonte serifada embutida, morcego dourado como
+imagem real, fundo preto com vinheta vermelha, cartões em
+gradiente com borda dourada e arquivo em cartão próprio na
+lista. As outras telas herdam o sistema visual e entram nos
+próximos lotes. Nenhuma função mudou de lugar.
+
 ## 📥 Instalação e atualização
 
 1. Abra a release mais recente no GitHub.
@@ -260,6 +322,22 @@ Nenhum APK é impossível de analisar, mas a proteção dificulta adulteração 
 ---
 
 # 🧾 Histórico das versões
+
+## v77 — Congelamento automático
+
+Congelamento automático próprio ao desligar a tela, com lista persistida, migração dos apps congelados agora, atraso de 0s/30s/1min/5min, cancelamento ao desbloquear antes, exceção enquanto carrega, protegidos que nunca congelam sozinhos e escolha explícita ao descongelar app da lista.
+
+## v76 — Descongelar completo e diagnóstico do ícone
+
+Descongelar confere pacote, tela inicial e suspensão do sistema, relendo o estado real antes de afirmar sucesso; Detalhes do app ganhou o Diagnóstico do ícone com três selos relidos na hora.
+
+## v75 — Desafio visual em todas as telas
+
+Reconstrução visual seguindo os layouts aprovados em todas as telas que faltavam, no mesmo sistema de cartões em gradiente com borda dourada, morcego dourado real e fonte serifada embutida, sem mudar função de lugar.
+
+## v74 — Desafio visual, lote piloto
+
+Reconstrução visual seguindo os layouts aprovados em Início, Arquivos, Ferramentas e gaveta, Dentro do APK/ZIP, Informações do APK e Configurações.
 
 ## v73 — Aviso de atualização rápido
 
@@ -687,5 +765,35 @@ Baixe o arquivo **hk-manager-v73.apk** nos Assets abaixo. Não baixe o **Source 
 ### Como atualizar
 
 Quem já usa a v72 pode baixar o `hk-manager-v73.apk` desta release e instalar por cima, sem desinstalar.
+
+**Feito por Lord Hk.** 🦇
+
+---
+
+# 🚀 Notas da release v77
+
+## HK Manager v77 — Congelamento automático + visual novo em todas as telas
+
+Esta atualização junta tudo que saiu depois da v73: o visual novo seguindo os layouts aprovados, o descongelar completo e o congelamento automático próprio do HK Manager.
+
+### Novidades
+
+- **Congelamento automático (v77):** ao desligar a tela, o HK congela os apps da lista própria via Shizuku/root, com atraso à escolha — **Imediato, 30 segundos, 1 minuto ou 5 minutos**. Desbloquear antes cancela a rodada. Tem exceção **não congelar enquanto carrega** e registro da última rodada.
+- **Migração fácil:** o botão **Usar os apps congelados agora como lista** monta a lista a partir dos apps congelados no aparelho, com escolha de substituir ou somar.
+- **Protegidos nunca congelam sozinhos:** HK Manager, Shizuku, lançador, teclado, telefone/SMS padrão, SystemUI, Configurações e instalador ficam fora sempre.
+- **Sem surpresa ao descongelar:** descongelar na mão um app da lista pergunta se ele sai da lista ou fica para congelar de novo ao desligar a tela.
+- **Descongelar completo (v76):** confere pacote, ícone na tela inicial e suspensão do sistema, relendo o estado real antes de afirmar sucesso. Detalhes do app ganhou o **Diagnóstico do ícone** com três selos.
+- **Visual novo em todas as telas (v74/v75):** reconstrução seguindo os layouts aprovados — fonte serifada embutida, morcego dourado real, fundo preto com vinheta vermelha e cartões em gradiente com borda dourada. Nenhuma função mudou de lugar e o widget ficou como estava.
+- Descrição completa agrupada por função, com histórico resumido da v1 à v77.
+
+> ⚠️ **Aviso do Android ao instalar:** como o HK Manager é baixado fora da Play Store e usa permissões poderosas, o Play Protect pode mostrar “pode ser nocivo/perigoso”. É o aviso padrão para aplicativo fora da loja. Baixando do canal oficial **LordHkx/hk-manager**, toque em **Mais detalhes → Instalar mesmo assim**.
+
+### Baixar
+
+Baixe o arquivo **hk-manager-v77.apk** nos Assets abaixo. Não baixe o **Source code** achando que é o aplicativo.
+
+### Como atualizar
+
+Quem já usa a v73 (ou qualquer versão anterior com a mesma assinatura) pode baixar o `hk-manager-v77.apk` desta release e instalar por cima, sem desinstalar e sem perder as configurações. Quem está na v69 ou mais nova também recebe o aviso de atualização direto no aplicativo ao abrir.
 
 **Feito por Lord Hk.** 🦇
